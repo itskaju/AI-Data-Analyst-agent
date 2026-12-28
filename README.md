@@ -1,9 +1,7 @@
 # 🤖 AI Data Analyst Agent
 
-[![CI](https://github.com/Dark-Frost009/ai-data-analyst-agent/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Dark-Frost009/ai-data-analyst-agent/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/Dark-Frost009/ai-data-analyst-agent)](https://github.com/Dark-Frost009/ai-data-analyst-agent/releases/latest)
-[![Live demo](https://img.shields.io/badge/live%20demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://groq-data-analyst.streamlit.app/)
-[![Image](https://img.shields.io/badge/image-ghcr.io-2496ED?logo=docker&logoColor=white)](https://github.com/Dark-Frost009/ai-data-analyst-agent/pkgs/container/ai-data-analyst-agent)
+[![Live demo](https://ai-data-analyst-agentgit-4kmuybaesnwfbaqbbtwdbs.streamlit.app/)
+
 
 Upload a CSV, ask a question in plain English, and get an answer with a table,
 a chart and a short explanation.
@@ -12,7 +10,7 @@ Under the hood, Groq turns the question into DuckDB SQL, an independent
 SQLGlot security layer validates that SQL, and DuckDB runs it read-only
 against your data.
 
-**[Open the live demo →](https://groq-data-analyst.streamlit.app/)** The demo
+**[Open the live demo →](https://ai-data-analyst-agentgit-4kmuybaesnwfbaqbbtwdbs.streamlit.app/)** The demo
 is protected by a shared access code (it guards the free AI quota); ask the
 author for access. The free host sleeps when idle, so the first visit may take
 a moment to wake up.
@@ -652,8 +650,7 @@ set `APP_ENV=production` and a strong `APP_ACCESS_PASSWORD`.
 ### Published container image
 
 CI builds the image for `linux/amd64` and `linux/arm64`, pushes it to the
-public GHCR package
-[`ghcr.io/dark-frost009/ai-data-analyst-agent`](https://github.com/Dark-Frost009/ai-data-analyst-agent/pkgs/container/ai-data-analyst-agent)
+
 once tests, the Docker health check and manifest validation pass, and attaches
 a signed build-provenance attestation.
 
@@ -1032,7 +1029,7 @@ Please report security problems privately as described in
 AI/ML • Data Analytics • Python
 
 GitHub:  
-https://github.com/Dark-Frost009
+https://ai-data-analyst-agentgit-4kmuybaesnwfbaqbbtwdbs.streamlit.app/
 
 ---
 
@@ -1041,7 +1038,7 @@ https://github.com/Dark-Frost009
 **v1.2.0, deployed on Streamlit Community Cloud with Groq and a shared access
 code.**
 
-- Live app: [groq-data-analyst.streamlit.app](https://groq-data-analyst.streamlit.app/)
+- Live app:https://ai-data-analyst-agentgit-4kmuybaesnwfbaqbbtwdbs.streamlit.app/
   (access code on request).
 - Container image on GHCR, plus Docker Compose, Kustomize and Helm deployment
   options, all validated in CI.
